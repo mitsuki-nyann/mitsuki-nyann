@@ -1,30 +1,64 @@
-# みつき / PIXEL PROFILE
+# みつき
 
-![みつきのDS風ステータス](generated/profile.svg)
+**学んで、作って、確かめる。**
 
-数学・電気・プログラミング。学んで、小さく作る。
+数学・電気・プログラミングを勉強しています。  
+式やコードを読んで、具体例を試して、自分の言葉で説明できるようになるのが目標です。
 
-- 能力値：取り組んだPRと学習記録の累積EXP
-- タイプ・特性：直近20件のマージ済みPRから自動更新
-- 習得中：第二種電気工事士（学科合格）
+[作ったもの](#作ったもの) · [勉強していること](#勉強していること) · [学び方](#学び方)
 
-[編集・使い方](GUIDE.md) · [非公開PRの接続設定](CONNECT_PRIVATE.md) · [自動更新](https://github.com/mitsuki-nyann/mitsuki-nyann/actions)
+## 作ったもの
+
+### 解と係数の関係を、暗算で。
+
+**[ビエタの公式・暗算トレーニング](https://vieta-mental-math-standalone.vercel.app/)**
+
+方程式の係数から、解の和・積や解そのものを考える練習アプリ。  
+スマホのブラウザで遊べます。
+
+[アプリを開く](https://vieta-mental-math-standalone.vercel.app/) · [コードを見る](https://github.com/mitsuki-nyann/vieta-mental-math)
+
+<details>
+<summary>どんな数学を使っているの？</summary>
+
+二次方程式 $ax^2+bx+c=0$（$a\ne0$）の2つの解を $\alpha,\beta$ とすると、
+
+```math
+\alpha+\beta=-\frac{b}{a},\qquad
+\alpha\beta=\frac{c}{a}
+```
+
+例えば $x^2-5x+6=0$ なら、和が $5$、積が $6$ になる2つの数を探します。  
+答えは $2$ と $3$。
+
+公式を覚えるだけでなく、具体的な問題で使う練習を形にしました。
+
+</details>
+
+## 勉強していること
+
+| 分野 | 関心 |
+| :--- | :--- |
+| 数学 | 線形代数・微積分。定義と計算、具体例をつなぐ |
+| 電気 | 回路・電気工事・制御。式と実物の動きをつなぐ |
+| プログラミング | 小さなアプリ・自動化。思いついたことを動く形にする |
+
+<details>
+<summary>もう少し詳しく</summary>
+
+- **数学**：手を動かして計算しながら学び、ノートや説明にまとめる。
+- **電気**：第二種電気工事士の学科に合格。複線図や技能を学習中。
+- **プログラミング**：HTML・CSS・JavaScript / TypeScriptを使って、画面・API・保存の仕組みを学ぶ。
+- **ものづくり**：制御・ロボット・電子工作にも関心があります。
+
+</details>
+
+## 学び方
+
+小さく作る → 仕組みを理解する → 少し変える → 結果を確かめる。
+
+動いた理由も、うまくいかなかった理由も、次に使える記録として残していきたいです。
 
 ---
 
-## Hi there 👋
-
-<!--
-**mitsuki-nyann/mitsuki-nyann** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[公開リポジトリを見る](https://github.com/mitsuki-nyann?tab=repositories)
